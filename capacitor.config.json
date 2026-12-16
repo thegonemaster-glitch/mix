@@ -1,0 +1,9 @@
+{
+  "appId": "com.djgone.mixer",
+  "appName": "DJ GONE MIXER",
+  "webDir": "www",
+  "backgroundColor": "#14161d",
+  "android": {
+    "allowMixedContent": false
+  }
+}
